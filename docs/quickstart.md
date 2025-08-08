@@ -209,6 +209,16 @@ There are several ways to set your API keys:
 `gpt-5` and friends are not included in `litellm` yet, so we need to register them manually.
 For this, first create the following file:
 
+### GitHub Token
+
+To access private repositories or avoid API rate limits, set your GitHub token:
+
+```bash
+export GITHUB_TOKEN=your_token_here
+```
+
+The token requires `repo` scope for private repository access.
+
 ??? note "model_registry.json"
 
     ```json
