@@ -34,7 +34,7 @@ dependencies = [
     "pyyaml",
     "requests",
     "jinja2",
-    "litellm",
+    "litellm[proxy]",
     "tenacity",
     "rich",
     "python-dotenv",
